@@ -1,0 +1,3 @@
+# Ingestion deps (used by the GitHub Actions workflow)
+pandas>=2.0
+requests>=2.31
