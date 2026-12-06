@@ -16,6 +16,9 @@ GitHub Actions cron (every 6h)
 Streamlit Community Cloud ── dashboard/app.py reads the DB through named SQL queries
 ```
 
+## Link
+https://world-weather-pipeline-n2xwasntuwvs6vycjdewmc.streamlit.app/
+
 ## Quick start
 
 ```bash
